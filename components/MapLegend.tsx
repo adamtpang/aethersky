@@ -11,6 +11,10 @@ export default function MapLegend({ inline = false }: { inline?: boolean }) {
           : "pointer-events-none absolute bottom-7 left-3 z-[1000] hidden border border-line bg-bg/90 px-2.5 py-1.5 text-[11px] leading-relaxed text-muted sm:block"
       }
     >
+      <p className="mb-1 text-fg">
+        Every mark is a plane in the air right now. Pink circles are two planes
+        this demo thinks are getting close.
+      </p>
       <p className="flex items-center gap-2">
         <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
           <path d="M6 1 L10 6 L6 11 L2 6 Z" fill="none" stroke="#dcd4ea" strokeWidth="1.4" />

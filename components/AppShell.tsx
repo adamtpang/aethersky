@@ -264,7 +264,7 @@ export default function AppShell() {
               type="button"
               aria-pressed={!conflictsOnly}
               onClick={() => setConflictsOnly(false)}
-              className={`px-2.5 py-1.5 ${
+              className={`min-h-11 px-3 py-1.5 sm:min-h-0 sm:px-2.5 ${
                 conflictsOnly ? "text-muted hover:text-fg" : "bg-accent font-semibold text-bg"
               }`}
             >
@@ -274,7 +274,7 @@ export default function AppShell() {
               type="button"
               aria-pressed={conflictsOnly}
               onClick={() => setConflictsOnly(true)}
-              className={`border-l border-line px-2.5 py-1.5 ${
+              className={`min-h-11 border-l border-line px-3 py-1.5 sm:min-h-0 sm:px-2.5 ${
                 conflictsOnly ? "bg-warn font-semibold text-bg" : "text-muted hover:text-fg"
               }`}
             >
