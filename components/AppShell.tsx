@@ -241,10 +241,10 @@ export default function AppShell() {
     <>
       <header className="shrink-0 border-b border-line bg-bg px-3 py-2 sm:px-4">
         <h1 className="text-[14px] font-semibold leading-snug text-fg">
-          A prototype: see planes over the US right now, and which pairs are flying close together
+          A prototype visualization of planes over the US right now, and which pairs are flying close together
         </h1>
         <p className="mt-0.5 text-[12px] leading-snug text-muted">
-          Built after the FAA ground stop of November 13, 2026. It would not have prevented it.{" "}
+          Built after the FAA ground stop of November 13, 2026.{" "}
           <a className="underline" href="/about">Why it exists</a>
         </p>
       </header>
