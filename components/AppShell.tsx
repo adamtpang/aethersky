@@ -239,9 +239,15 @@ export default function AppShell() {
 
   return (
     <>
-      <h1 className="shrink-0 border-b border-line bg-bg px-3 py-2 text-[14px] font-semibold leading-snug text-fg sm:px-4">
-        See planes over the US right now, and which pairs are getting close
-      </h1>
+      <header className="shrink-0 border-b border-line bg-bg px-3 py-2 sm:px-4">
+        <h1 className="text-[14px] font-semibold leading-snug text-fg">
+          A prototype: see planes over the US right now, and which pairs are flying close together
+        </h1>
+        <p className="mt-0.5 text-[12px] leading-snug text-muted">
+          Built after the FAA ground stop of November 13, 2026. It would not have prevented it.{" "}
+          <a className="underline" href="/about">Why it exists</a>
+        </p>
+      </header>
       {traffic.error ? <FeedBanner message={traffic.error} /> : null}
       <main className="relative grid min-h-0 flex-1 grid-rows-[minmax(0,55%)_minmax(0,45%)] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-1">
         <div className="relative min-h-0 bg-bg">
